@@ -109,8 +109,8 @@ naturally   context     + ranking   reasoning    loop
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/CropFit_prototyp.git
-cd CropFit_prototyp
+git clone https://github.com/himanshi-kumar/CropFit.git
+cd CropFit
 
 # Install dependencies
 npm install
@@ -133,7 +133,7 @@ npm run preview
 ## 📂 Project Structure
 
 ```
-CropFit_prototyp/
+CropFit/
 ├── index.html                    # Entry HTML — Hindi lang, emoji favicon, SEO meta
 ├── public/
 │   ├── farm-hero.png             # Watercolor agricultural field illustration
